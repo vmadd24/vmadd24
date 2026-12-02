@@ -56,27 +56,6 @@ Currently, I work at **APS Data Technologies**, where I design and develop backe
 
 ---
 
-## 📊 Software Engineer | InfoSmart Technologies
-**Dec 2025 – June 2026**
-
-- Developed backend services and RESTful APIs using **Python**, **Django**, and **Django REST Framework** to process and manage digital advertising campaign data.
-- Built and optimized APIs for ingesting and serving ad performance metrics (impressions, clicks, conversions, spend), reducing response latency by **20%**.
-- Designed **PostgreSQL** database schemas and SQL queries for large advertising datasets, improving query performance by **35%**.
-- Implemented data processing workflows to validate, transform, and aggregate advertising data, ensuring accuracy for reporting and analytics.
-- Built ETL pipelines using **Apache Airflow** and **Celery** to process advertising data from multiple sources into centralized data stores, streamlining downstream reporting workflows.
-
----
-
-## ✈️ Software Engineer Intern | Honeywell Aerospace
-**Jan 2023 – Jun 2023**
-
-- Developed backend microservices and REST APIs using **Java** and **Spring Boot** for aerospace software applications.
-- Built Python-based pattern matching algorithms and automation scripts to extract, clean, and analyze over **25 years of archived operational data** for trend analysis and reporting.
-- Migrated legacy file-based data storage to **PostgreSQL**, improving search performance and reducing manual lookup effort by **8–10 hours per cycle**.
-- Tested REST APIs using **JUnit** and **Postman**, achieving **95% test coverage**.
-
----
-
 # 🚀 Tech Stack
 
 ## Languages
